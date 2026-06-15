@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmácia Mello Leal</title>
+    <meta name="description" content="Tradição, confiança e cuidado com a sua saúde desde 1978.">
+    <meta property="og:title" content="Farmácia Mello Leal" />
+    <meta property="og:description" content="Tradição, confiança e cuidado com a sua saúde desde 1978." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://farmamelloleal.com.br" />
+    <meta property="og:image" content="https://farmamelloleal.com.br/img/" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#009688',
+                            dark: '#00796b'
+                        },
+                        secondary: '#e53935'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <header id="header" class="fixed w-full z-50 transition-all duration-300 glass-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-bold text-2xl tracking-wider logo-text">FARMÁCIA MELLO LEAL</a>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="hover:text-primary transition-colors font-medium">Início</a>
+                    <a href="#sobre" class="hover:text-primary transition-colors font-medium">Sobre Nós</a>
+                    <a href="#servicos" class="hover:text-primary transition-colors font-medium">Serviços</a>
+                    <a href="#galeria" class="hover:text-primary transition-colors font-medium">Galeria</a>
+                    <a href="#contato" class="hover:text-primary transition-colors font-medium">Contato</a>
+                </nav>
+
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/552125732000" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-5 py-2.5 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        Peça pelo WhatsApp
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-white focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden glass-dark absolute w-full left-0 top-20 border-t border-white/10">
+            <nav class="flex flex-col px-4 pt-2 pb-6 space-y-2">
+                <a href="#inicio" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10">Início</a>
+                <a href="#sobre" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10">Sobre Nós</a>
+                <a href="#servicos" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10">Serviços</a>
+                <a href="#galeria" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10">Galeria</a>
+                <a href="#contato" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10">Contato</a>
+                <a href="https://wa.me/552125732000" target="_blank" class="flex items-center gap-2 bg-green-500 text-white px-3 py-3 mt-4 rounded-md font-medium">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Peça pelo WhatsApp
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="relative h-screen flex items-center justify-center text-center px-4" style="background-image: url('img/2.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+            <div class="absolute inset-0 bg-black/60 z-0"></div>
+            <div class="relative z-10 glass p-10 md:p-16 rounded-3xl max-w-4xl animate-on-scroll">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 drop-shadow-lg">Farmácia Mello Leal</h1>
+                <p class="text-xl md:text-3xl text-gray-200 mb-10 font-light drop-shadow-md">Cuidando de você!</p>
+                <a href="https://wa.me/552125732000" target="_blank" class="inline-flex items-center gap-3 bg-secondary hover:bg-red-700 text-white text-lg px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105 shadow-xl hover:shadow-red-500/50">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Faça seu Pedido
+                </a>
+            </div>
+        </section>
+
+        <section id="sobre" class="py-24 bg-white relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#009688 1px, transparent 1px); background-size: 30px 30px;"></div>
+            <div class="max-w-5xl mx-auto px-6 relative z-10 text-center animate-on-scroll">
+                <h2 class="text-4xl font-bold text-gray-800 mb-10 relative inline-block">
+                    Sobre Nós
+                    <span class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-primary rounded-full"></span>
+                </h2>
+                <div class="text-lg text-gray-600 leading-relaxed space-y-6 text-justify md:text-center">
+                    <p>Sobre a Farmácia Mello Leal - Cityfarma</p>
+                    <p>Fundada em 20 de abril de 1978, a Farmácia Mello Leal nasceu com o compromisso de cuidar da saúde e do bem-estar de seus clientes, oferecendo atendimento de qualidade, confiança e dedicação em cada serviço prestado.</p>
+                    <p>Há mais de 30 anos, somos filiados à Rede Cityfarma, fortalecendo nosso compromisso com a qualidade, a competitividade e o acesso aos melhores produtos e serviços farmacêuticos.</p>
+                    <p>Ao longo de mais de quatro décadas de história, construímos uma relação sólida com a comunidade, baseada no respeito, na ética e no atendimento humanizado, sempre com excelência e responsabilidade.</p>
+                    <p>Disponibilizamos uma ampla variedade de medicamentos, produtos de perfumaria, higiene pessoal e cuidados com a saúde, sempre buscando atender às necessidades de toda a família.</p>
+                    <p>Contamos com uma equipe treinada, qualificada e com muitos anos de experiência no setor farmacêutico, preparada para orientar e atender as necessidades de cada cliente.</p>
+                    <p>Além disso, mantemos farmacêuticos presentes durante o horário de funcionamento, garantindo suporte técnico, segurança e orientação profissional para o uso correto dos medicamentos.</p>
+                    <p>Pensando na comodidade de nossos clientes, oferecemos também serviço de entrega em domicílio, levando praticidade, agilidade e conforto para quem precisa cuidar da saúde sem sair de casa.</p>
+                    <p class="font-semibold text-primary mt-8">Na Farmácia Mello Leal, tradição e confiança caminham lado a lado há mais de 48 anos, sempre com o propósito de cuidar de você e da sua família com carinho, atenção e profissionalismo. Farmácia Mello Leal – Tradição, confiança e cuidado com a sua saúde desde 1978.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="py-24 bg-gray-50 relative">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-4xl font-bold text-gray-800 relative inline-block">
+                        Nossos Serviços
+                        <span class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-primary rounded-full"></span>
+                    </h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="card-glass rounded-2xl p-8 text-center transform transition duration-500 hover:-translate-y-2 animate-on-scroll">
+                        <svg class="w-16 h-16 text-primary mx-auto mb-6 drop-shadow-md" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <g fill="currentColor"> <path fill="none" d="M0 0H24V24H0z" /> <path d="M19 2v2h-2v3c1.657 0 3 1.343 3 3v11c0 .552-.448 1-1 1H5c-.552 0-1-.448-1-1V10c0-1.657 1.343-3 3-3V4H5V2h14zm-2 7H7c-.552 0-1 .448-1 1v10h12V10c0-.552-.448-1-1-1zm-4 2v2h2v2h-2.001L13 17h-2l-.001-2H9v-2h2v-2h2zm2-7H9v3h6V4z" /> </g> </svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Medicamentos</h3>
+                        <p class="text-gray-600">Ampla variedade de medicamentos éticos, genéricos e similares com orientação farmacêutica especializada.</p>
+                    </div>
+                    
+                    <div class="card-glass rounded-2xl p-8 text-center transform transition duration-500 hover:-translate-y-2 animate-on-scroll" style="transition-delay: 100ms;">
+                        <svg class="w-16 h-16 text-primary mx-auto mb-6 drop-shadow-md" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 442 442" xml:space="preserve"> <g> <path d="M231.5,50.5c0-5.79-4.71-10.5-10.5-10.5c-5.79,0-10.5,4.71-10.5,10.5S215.21,61,221,61C226.79,61,231.5,56.29,231.5,50.5z" /> <path d="M346,163.682h-60V122c0-5.522-4.478-10-10-10h-10V10c0-5.523-4.478-10-10-10h-70c-5.523,0-10,4.477-10,10v102h-10 c-5.523,0-10,4.478-10,10v41.682H96c-11.028,0-20,8.972-20,20V422c0,11.028,8.972,20,20,20h250c11.028,0,20-8.972,20-20V183.682 C366,172.653,357.028,163.682,346,163.682z M196,20h50v92h-50V20z M96,422V183.682h70c5.523,0,10-4.477,10-10V132h35v71.682h-85 c-5.523,0-10,4.478-10,10V392c0,5.522,4.477,10,10,10h190c5.522,0,10-4.478,10-10v-60.892c0-5.522-4.478-10-10-10s-10,4.478-10,10 V382H136V223.682h75V352c0,5.522,4.477,10,10,10c5.523,0,10-4.478,10-10V223.682h75V297c0,5.522,4.478,10,10,10s10-4.478,10-10 v-83.318c0-5.522-4.478-10-10-10h-85V132h35v41.682c0,5.523,4.478,10,10,10h70L346.002,422H96z" /> </g> </svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Perfumaria</h3>
+                        <p class="text-gray-600">As melhores marcas em produtos de higiene pessoal, dermocosméticos e cuidados diários.</p>
+                    </div>
+
+                    <div class="card-glass rounded-2xl p-8 text-center transform transition duration-500 hover:-translate-y-2 animate-on-scroll" style="transition-delay: 200ms;">
+                        <svg class="w-16 h-16 text-primary mx-auto mb-6 drop-shadow-md" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M19 2C19 2 21 3.2 21 6C21 8.8 19 10 19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M17 4C17 4 18 4.6 18 6C18 7.4 17 8 17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M17.9975 18C18 17.8358 18 17.669 18 17.5C18 15.0147 14.4183 13 10 13C5.58172 13 2 15.0147 2 17.5C2 19.9853 2 22 10 22C12.231 22 13.8398 21.8433 15 21.5634" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Atendimento</h3>
+                        <p class="text-gray-600">Atenção farmacêutica, verificação de pressão, delivery rápido e suporte humanizado para você.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-4xl font-bold text-gray-800 relative inline-block">
+                        Nossa Galeria
+                        <span class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-primary rounded-full"></span>
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 animate-on-scroll">
+                    <div class="overflow-hidden rounded-xl shadow-lg aspect-[4/5] relative group">
+                        <img src="img/1.jpg" alt="Fachada da Farmácia" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    </div>
+                    <div class="overflow-hidden rounded-xl shadow-lg aspect-[4/5] relative group">
+                        <img src="img/2.jpg" alt="Interior da Farmácia" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    </div>
+                    <div class="overflow-hidden rounded-xl shadow-lg aspect-[4/5] relative group">
+                        <img src="img/3.jpg" alt="Sessão de Perfumaria" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    </div>
+                    <div class="overflow-hidden rounded-xl shadow-lg aspect-[4/5] relative group">
+                        <img src="img/4.jpg" alt="Sessão de Medicamentos" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-4xl font-bold text-gray-800 relative inline-block">
+                        Contato e Localização
+                        <span class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-primary rounded-full"></span>
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 animate-on-scroll">
+                    <div class="card-glass p-8 md:p-10 rounded-3xl h-full flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-4">Informações da Empresa</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">Razão Social:</span> 
+                                <span>FARMACIA MELLO LEAL LTDA</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">CNPJ:</span> 
+                                <span>29.518.347/0001-02</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">Endereço:</span> 
+                                <span>R TEIXEIRA RIBEIRO, 689, LOJA</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">Bairro:</span> 
+                                <span>BONSUCESSO</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">Cidade/UF:</span> 
+                                <span>RIO DE JANEIRO - RJ</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">CEP:</span> 
+                                <span>21.044-251</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-bold w-32 shrink-0">Telefone:</span> 
+                                <span>(21) 2573-2000</span>
+                            </li>
+                            <li class="flex items-start break-all">
+                                <span class="font-bold w-32 shrink-0">E-mail:</span> 
+                                <span>MOTTA@GESTAONOVAREJO.COM.BR</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <a href="https://wa.me/552125732000" target="_blank" class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-xl font-bold transition-all shadow-lg w-full justify-center">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                                Falar com Atendente
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="h-[500px] lg:h-auto rounded-3xl overflow-hidden shadow-lg border border-gray-200">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.356133038487!2d-43.25140462469446!3d-22.863261679285746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997ea1a6db1a03%3A0xcafdbd5102555bb0!2sR.%20Teixeira%20Ribeiro%2C%20689%20-%20Bonsucesso%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2021044-251!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-10 border-t-4 border-primary">
+        <div class="max-w-7xl mx-auto px-6 text-center space-y-4">
+            <h4 class="text-xl font-bold text-white tracking-widest">FARMÁCIA MELLO LEAL</h4>
+            <p class="text-sm">CNPJ: 29.518.347/0001-02 | FARMACIA MELLO LEAL LTDA</p>
+            <div class="pt-4 flex flex-col md:flex-row items-center justify-center gap-4 text-sm">
+                <span>&copy; <script>document.write(new Date().getFullYear())</script> Farmácia Mello Leal. Todos os direitos reservados.</span>
+                <span class="hidden md:inline text-gray-600">|</span>
+                <a href="#" id="open-modal" class="hover:text-primary transition-colors underline decoration-dotted">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="privacy-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center px-4 bg-black/60 backdrop-blur-sm transition-opacity">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[80vh] overflow-y-auto shadow-2xl transform scale-100 transition-transform p-8 relative">
+            <button id="close-modal" class="absolute top-4 right-6 text-gray-400 hover:text-gray-800 text-3xl font-light focus:outline-none">&times;</button>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-4">Política de Privacidade</h2>
+            <div class="text-gray-600 space-y-4 text-justify">
+                <p>A <strong>Farmácia Mello Leal</strong> respeita a sua privacidade e garante o sigilo total das informações que você nos fornece. Esta Política de Privacidade explica como lidamos com os dados em nosso site institucional.</p>
+                <p>Este site tem caráter meramente informativo e institucional. Nós <strong>não coletamos, armazenamos ou processamos</strong> dados pessoais dos visitantes através de formulários, cadastros ou cookies de rastreamento avançado em nossa página.</p>
+                <p>O único canal de comunicação disponibilizado é o redirecionamento direto para o nosso WhatsApp oficial. Ao clicar no botão, você será direcionado para o aplicativo do WhatsApp e a comunicação seguirá os termos de privacidade da plataforma de mensagens.</p>
+                <p>Caso tenha alguma dúvida sobre nossas práticas, sinta-se à vontade para nos contatar através do telefone ou e-mail disponibilizados na seção de contato do site.</p>
+            </div>
+            <div class="mt-8 text-center">
+                <button id="close-modal-btn" class="bg-primary hover:bg-primary-dark text-white px-8 py-3 rounded-full font-bold transition-colors">Ciente e Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
